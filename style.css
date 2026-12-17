@@ -1,0 +1,23 @@
+:root{--red:#ff3b2f;--ink:#160403;--cream:#fff4d6;--yellow:#ffe14d;--mut:#6b2a24}
+*{box-sizing:border-box}
+body{margin:0;background:var(--red);color:var(--ink);font:17px/1.6 Archivo,system-ui,-apple-system,sans-serif}
+a{color:var(--ink);font-weight:700}
+.wrap{max-width:760px;margin:0 auto;padding:24px 20px 64px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px}
+.logo{font:400 30px/1 'Archivo Black',sans-serif;text-decoration:none}
+nav a{margin-left:16px;text-decoration:none}
+h1{font:400 clamp(40px,9vw,68px)/1 'Archivo Black',sans-serif;margin:32px 0 12px;letter-spacing:-1px}
+h2{font:400 26px/1.15 'Archivo Black',sans-serif;margin:32px 0 8px}
+h3{font:400 19px/1.2 'Archivo Black',sans-serif;margin:22px 0 4px}
+.card{background:var(--cream);border:3px solid var(--ink);border-radius:22px;padding:22px 24px;box-shadow:0 5px 0 var(--ink);margin:18px 0}
+.hero{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.ball{width:200px;aspect-ratio:1;border-radius:50%;background:var(--ink);display:grid;place-items:center;box-shadow:inset -16px -20px 0 #000,0 12px 0 #b81d14}
+.ball span{width:62%;aspect-ratio:1;border-radius:50%;background:var(--yellow);display:grid;place-items:center;font:400 26px 'Archivo Black'}
+.say{font:400 22px/1.25 'Archivo Black',sans-serif;margin:0}
+.say b{font-weight:400;background:var(--yellow);padding:0 6px;border-radius:6px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-block;background:var(--ink);color:var(--yellow);border-radius:14px;padding:12px 18px;text-decoration:none;font-weight:800}
+.small{font-size:14px;color:var(--mut)}
+ul{padding-left:22px}li{margin:4px 0}
+footer{margin-top:40px;font-size:14px}
+@media(max-width:560px){.hero{grid-template-columns:1fr}.ball{width:160px;margin:0 auto}}
