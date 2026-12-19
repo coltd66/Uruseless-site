@@ -1,3 +1,2 @@
-# app-ads.txt for uR Useless! (Google AdMob).
-# Fill in the AdMob publisher ID and remove the leading "# " on the next line:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# app-ads.txt for uR Useless! (Google AdMob)
+google.com, pub-8657983715634036, DIRECT, f08c47fec0942fa0
